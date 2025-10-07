@@ -2,7 +2,7 @@
 
 Este repositório contém a solução para o desafio prático de desenvolvimento e implementação de uma suíte de testes unitários automatizados. O projeto escolhido é uma **Calculadora de Índice de Massa Corporal (IMC)** simples, desenvolvida em Python, com foco em atingir **100% de cobertura** das regras de negócio críticas.
 
-## 🚀 Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 * **Linguagem:** Python
 * **Framework de Teste:** Pytest
@@ -10,7 +10,7 @@ Este repositório contém a solução para o desafio prático de desenvolvimento
 
 ---
 
-## 📋 Regras de Negócio Testadas
+## Regras de Negócio Testadas
 
 O projeto implementa duas funcionalidades principais: o cálculo do IMC e a classificação do resultado, além de validações robustas para os dados de entrada.
 
@@ -43,7 +43,7 @@ A classificação é baseada nas seguintes faixas (Todas as faixas e seus limite
 
 ---
 
-## ⚙️ Como Executar os Testes
+## Como Executar os Testes
 
 Para rodar os testes e gerar o relatório de cobertura, siga os passos abaixo no terminal:
 
