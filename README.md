@@ -52,6 +52,7 @@ Para rodar os testes e gerar o relatório de cobertura, siga os passos abaixo no
 ```bash
 git clone [https://github.com/peterboy842/qa20252-pedro.git](https://github.com/peterboy842/qa20252-pedro.git)
 cd qa20252-pedro
+```
 
 ### 2. Execução dos Testes e Relatório de Cobertura
 
@@ -59,11 +60,10 @@ Execute o comando a seguir para rodar todos os testes unitários e gerar o relat
 
 ```bash
 pytest --cov=imc_calculator
+```
 
 ### 3. Dentro do Bloco de Resultado (Contexto do Relatório)
 
 Aqui, ele é colocado **dentro do bloco de código** para mostrar o **contexto** do relatório de cobertura, imitando o que aparece no seu terminal:
-
-```markdown
 
 ![Relatório de Cobertura de Testes (100%)](assets/cobertura_100.png)
